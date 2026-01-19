@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div id="loader" style="position: fixed; top:0; left:0; width:100%; height:100%; background:#0f0f0f; display:flex; align-items:center; justify-content:center; z-index:2000; transition:0.6s;">
+        <div style="width:60px; height:60px; border:6px solid #222; border-top:6px solid #0dd3ff; border-radius:50%; animation:spin 1s linear infinite;"></div>
+    </div>
+
+    <style>
+        @keyframes spin {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+
+    <header id="header">
+        <h1>My Portfolio</h1>
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+        <nav id="navMenu">
+            <a href="#about">About</a>
+            <a href="#designs">Designs</a>
+            <a href="#videos">Videos</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Hello, I'm <span class="accent" style="color:#0dd3ff;">MOJARES, DIAMOND ACE, M.</span></h2>
+            <p>A modern creative designer & editor. I create professional designs, graphics, and high‑quality video edits. Welcome to my portfolio.</p>
+        </div>
+        <div class="hero-img">
+            <img src="image/FB_IMG_1761554729560.jpg" alt="My Photo">
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <img src=  "" alt="">
+        <h2>About Me</h2>
+        <p>I am currently an IT student who has developed a strong foundation in UI/UX design, video editing, and layout design. Over the years, I have gained a great foundation of digital skills in creating polished and aesthetically pleasing digital content.
+            and small knowledge in coding. I use a lot of digital design software, including Adobe Photoshop, Illustrator, Affinity, and Canva, with proficiency in producing high-quality graphics for various types of projects. In regards to video editing,
+            I've developed experience in CapCut—where I have spent several years growing my style of editing—and I also have experience using DaVinci Resolve for a year to advance my skills in more advanced, cinematic editing styles. I also have a hands-on
+            year of experience using my graphic design software to develop polished, clean, modern, organized layouts. I love to complete work that is still good and user-friendly while using good aesthetics as an interjection. I have a passion for learning,
+            building upon what I have learned, and staying current to design trends/technologies to drive my development in creating high-quality digital output on company sites, social media, and all other forms of digital platforms.</p>
+    </section>
+
+
+    <section class="section" id="designs">
+        <h2>My Designs</h2>
+        <div class="gallery">
+            <img src="image/dji.png" alt="Design 1">
+            <img src="image/porsche-911.png" alt="Design 2">
+            <img src="image/911 copy2.png" alt="Design 3">
+            <img src="image/poster.png" alt="Design 4">
+            <img src="image/before.png" alt="Design 5">
+            <img src="image/manny.png" alt="Design 6">
+        </div>
+    </section>
+
+    <section class="section" id="skills">
+        <h2>My Skills</h2>
+        <div style="max-width:700px; margin:auto;">
+            <p>Coding</p>
+            <div style="background:#1a1a1a; border-radius:8px; height:12px; margin-bottom:20px;">
+                <div style="width:45%; height:12px; background:#0dd3ff; border-radius:8px;"></div>
+            </div>
+
+
+            <p>UI/UX Design</p>
+            <div style="background:#1a1a1a; border-radius:8px; height:12px; margin-bottom:20px;">
+                <div style="width:80%; height:12px; background:#0dd3ff; border-radius:8px;"></div>
+            </div>
+
+
+            <p>Graphic Design (PS, AI, Affinity, Canva)</p>
+            <div style="background:#1a1a1a; border-radius:8px; height:12px; margin-bottom:20px;">
+                <div style="width:75%; height:12px; background:#0dd3ff; border-radius:8px;"></div>
+            </div>
+
+
+            <p>Video Editing (CapCut, DaVinci)</p>
+            <div style="background:#1a1a1a; border-radius:8px; height:12px;">
+                <div style="width:90%; height:12px; background:#0dd3ff; border-radius:8px;"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="videos">
+        <h2>My Video Edits</h2>
+        <div class="videos">
+            <video controls src="your-video-1.mp4"></video>
+            <video controls src="your-video-2.mp4"></video>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Contact Me</h2>
+        <p>If you'd like to get in touch, feel free to reach out via email or follow me on social media!</p>
+    </section>
+    <div class="social-links">
+        <a href="https://www.facebook.com/share/1BbrL2DX6S/" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=amonmojares3@gmail.com" target="_blank">
+            <i class="fa-solid fa-envelope"></i>
+        </a>
+
+    </div>
+    <footer>
+        <p>© 2025 Your Name — All Rights Reserved</p>
+    </footer>
+    <script src="Index.js"></script>
+
+</body>
+
+</html>
